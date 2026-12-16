@@ -10,7 +10,7 @@
     "lint": "node bin/shelly-lint.js"
   },
   "dependencies": {
-    "acorn": "^8.19.0",
-    "js-yaml": "^5.5.0"
+    "acorn": "^8.19.2",
+    "js-yaml": "^5.6.0"
   }
 }
